@@ -55,7 +55,7 @@ export function Header() {
         <Link href="/" className="flex items-center gap-2.5">
           <Logo className="h-8 w-8 md:h-9 md:w-9" />
           <span className="font-display text-lg leading-none tracking-wide text-foreground md:text-xl">
-            Consultoradmin
+            Versalles
           </span>
         </Link>
 
