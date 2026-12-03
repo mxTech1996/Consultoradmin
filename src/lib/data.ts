@@ -34,11 +34,11 @@ export const dataSite = {
     "Whether you're a corporation seeking regulatory guidance, an entrepreneur navigating business formation, or an individual in need of legal representation, our team is here to support you with clarity, precision, and results driven solutions.",
   subtitle: "Legal Solutions & Strategic Consulting Tailored to Your Success",
   image_hero:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/como_1.jpg",
+    "https://images.pexels.com/photos/36765718/pexels-photo-36765718.jpeg",
   image_hero2:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/como2.jpg",
+    "https://images.pexels.com/photos/7876315/pexels-photo-7876315.jpeg",
   iconImage:
-    "https://cms-webserver-statics.s3.amazonaws.com/media/websites/consultoradmin-versalles-s-de-rl-de-cv-high-resolution-logo.png",
+    "https://images.pexels.com/photos/6077797/pexels-photo-6077797.jpeg",
   info: [
     {
       title: "Values",
@@ -73,7 +73,7 @@ export const dataSite = {
       description:
         "Strategic support for business planning, development, and operational efficiency.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como_3.jpg",
+        "https://images.pexels.com/photos/20752572/pexels-photo-20752572.jpeg",
     },
     {
       id: 500002,
@@ -81,7 +81,7 @@ export const dataSite = {
       description:
         "Creation, negotiation, and analysis of commercial and legal agreements.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como_5.jpg",
+        "https://images.pexels.com/photos/261621/pexels-photo-261621.jpeg",
     },
     {
       id: 500003,
@@ -89,7 +89,7 @@ export const dataSite = {
       description:
         "Comprehensive legal counsel and courtroom representation across multiple areas of law.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como._4.jpg",
+        "https://images.pexels.com/photos/7876197/pexels-photo-7876197.jpeg",
     },
     {
       id: 500004,
@@ -97,7 +97,7 @@ export const dataSite = {
       description:
         "Guidance on legal regulations and frameworks to ensure full compliance and minimize liabilities.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como_6_.jpg",
+        "https://images.pexels.com/photos/7821674/pexels-photo-7821674.jpeg",
     },
     {
       id: 500005,
@@ -105,7 +105,7 @@ export const dataSite = {
       description:
         "Professional handling of civil, commercial, and labor disputes, both in and out of court.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como_7_.jpg",
+        "https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg",
     },
     {
       id: 500006,
@@ -113,7 +113,7 @@ export const dataSite = {
       description:
         "Assistance with employment contracts, workplace policies, and labor dispute resolution.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como_8_.jpg",
+        "https://images.pexels.com/photos/36733329/pexels-photo-36733329.jpeg",
     },
     {
       id: 500007,
@@ -121,7 +121,7 @@ export const dataSite = {
       description:
         "Registration and defense of trademarks, patents, and copyrights.",
       image:
-        "https://cms-webserver-statics.s3.amazonaws.com/media/services/como9_.jpg",
+        "https://images.pexels.com/photos/35689925/pexels-photo-35689925.jpeg",
     },
   ],
   references: [
