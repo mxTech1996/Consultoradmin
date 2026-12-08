@@ -10,7 +10,7 @@ export const ApiTransaction = {
         headers: {
           "Content-Type": "application/json",
           "MERCHANT-API-KEY":
-            "e5AdcXI7EF1NSzQMyEQlZhhfuEinHU8MByocLDUXxERsKseJt8MRPT4Lb8RCw7U2",
+            "tGqUnSLoIYO15rxRohBuilOMmCGUfac3Y70BPLaD5HY2bGRI4fwhBPS4cY6ptYcU",
         },
       });
       return response.data;
