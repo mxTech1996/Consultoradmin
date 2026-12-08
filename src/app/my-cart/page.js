@@ -87,7 +87,7 @@ const CartSectionComponent = () => {
         phone_number: "+52" + phone,
         services: services,
         order_number: idTransaction,
-        sender: dataSite.email,
+        sender: "versalles",
       },
       email_for_client_data: {
         email: email,
@@ -315,7 +315,10 @@ const CartSectionComponent = () => {
                   {t("Your cart is empty", "Tu carrito está vacío")}
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  {t("Add an item to continue.", "Agrega un producto para continuar.")}
+                  {t(
+                    "Add an item to continue.",
+                    "Agrega un producto para continuar.",
+                  )}
                 </p>
               </div>
             ) : (
@@ -349,7 +352,11 @@ const CartSectionComponent = () => {
                           </h2>
                           <p className="mt-1 font-mono text-sm text-muted-foreground">
                             {formatCurrency(
-                              convertCurrencyAmount(product.price, "USD", currency),
+                              convertCurrencyAmount(
+                                product.price,
+                                "USD",
+                                currency,
+                              ),
                             )}
                           </p>
                         </div>
@@ -370,7 +377,10 @@ const CartSectionComponent = () => {
                         <div className="inline-flex h-10 shrink-0 border border-border">
                           <button
                             type="button"
-                            aria-label={t("Decrease quantity", "Reducir cantidad")}
+                            aria-label={t(
+                              "Decrease quantity",
+                              "Reducir cantidad",
+                            )}
                             disabled={quantity <= 1}
                             onClick={() => substProductItemCart(product.id)}
                             className="flex h-10 w-10 items-center justify-center border-r border-border text-foreground transition-colors hover:bg-secondary disabled:cursor-not-allowed disabled:opacity-40"
@@ -382,7 +392,10 @@ const CartSectionComponent = () => {
                           </span>
                           <button
                             type="button"
-                            aria-label={t("Increase quantity", "Aumentar cantidad")}
+                            aria-label={t(
+                              "Increase quantity",
+                              "Aumentar cantidad",
+                            )}
                             onClick={() => sumProductItemCart(product.id)}
                             className="flex h-10 w-10 items-center justify-center border-l border-border text-foreground transition-colors hover:bg-secondary"
                           >
@@ -439,7 +452,10 @@ const CartSectionComponent = () => {
                   >
                     <div className="sm:col-span-3">
                       <h2 className="font-display text-xl text-foreground">
-                        {t("Request a payment link", "Solicitar un link de pago")}
+                        {t(
+                          "Request a payment link",
+                          "Solicitar un link de pago",
+                        )}
                       </h2>
                       <p className="mt-1 text-sm text-muted-foreground">
                         {t(
@@ -505,7 +521,10 @@ const CartSectionComponent = () => {
               {t("Thank you for your order.", "Gracias por tu compra.")}
             </h1>
             <p className="mt-3 text-sm text-muted-foreground">
-              {t("Your transaction reference is", "Tu referencia de transacción es")}{" "}
+              {t(
+                "Your transaction reference is",
+                "Tu referencia de transacción es",
+              )}{" "}
               {transactionId}.
             </p>
             <div className="mx-auto mt-8 grid w-full max-w-xl gap-3 sm:grid-cols-2">
@@ -544,7 +563,10 @@ const CartSectionComponent = () => {
                   <h2 className="font-display text-xl text-foreground">
                     {t("Contact", "Contacto")}
                   </h2>
-                  <LockKeyhole className="h-4 w-4 text-accent" aria-hidden="true" />
+                  <LockKeyhole
+                    className="h-4 w-4 text-accent"
+                    aria-hidden="true"
+                  />
                 </div>
                 <div className="grid gap-4 sm:grid-cols-2">
                   <label className="block text-xs font-medium text-muted-foreground">
@@ -745,7 +767,9 @@ const CartSectionComponent = () => {
                   </p>
                   <p className="mt-2 font-display text-2xl">
                     {products.length}{" "}
-                    {products.length === 1 ? t("item", "artículo") : t("items", "artículos")}
+                    {products.length === 1
+                      ? t("item", "artículo")
+                      : t("items", "artículos")}
                   </p>
                 </div>
                 <span className="border border-primary-foreground/30 px-3 py-2 font-mono text-xs font-semibold">
@@ -785,7 +809,9 @@ const CartSectionComponent = () => {
                 <div className="flex justify-between gap-4 text-primary-foreground/75">
                   <dt>{t("Subtotal", "Subtotal")}</dt>
                   <dd>
-                    {formatCurrency(convertCurrencyAmount(cartTotalUsd, "USD", currency))}
+                    {formatCurrency(
+                      convertCurrencyAmount(cartTotalUsd, "USD", currency),
+                    )}
                   </dd>
                 </div>
                 {isValidDiscount && (
@@ -798,12 +824,15 @@ const CartSectionComponent = () => {
                   <dt className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-primary-foreground/75">
                     {t("Total", "Total")}
                   </dt>
-                  <dd className="font-display text-3xl">{formatCurrency(total)}</dd>
+                  <dd className="font-display text-3xl">
+                    {formatCurrency(total)}
+                  </dd>
                 </div>
               </dl>
               {currency === "MXN" && (
                 <p className="mt-5 border-t border-primary-foreground/20 pt-4 text-xs leading-5 text-primary-foreground/70">
-                  {t("Exchange rate", "Tipo de cambio")}: 1 USD = {MXN_PER_USD} MXN
+                  {t("Exchange rate", "Tipo de cambio")}: 1 USD = {MXN_PER_USD}{" "}
+                  MXN
                 </p>
               )}
             </aside>
