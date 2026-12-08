@@ -40,7 +40,7 @@ export function HeroSection() {
             }}
             className="mt-5 font-display text-4xl leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.2rem]"
           >
-            {dataSite.subtitle}
+            {t("heroSubtitle")}
           </motion.h1>
           <motion.p
             variants={{
@@ -49,7 +49,7 @@ export function HeroSection() {
             }}
             className="mt-6 max-w-md text-sm leading-7 text-primary-foreground/80"
           >
-            {dataSite.description}
+            {t("heroDescription")}
           </motion.p>
 
           <motion.div

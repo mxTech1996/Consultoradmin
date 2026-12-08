@@ -27,6 +27,9 @@ const translations = {
 
     // Hero (dataSite.subtitle / description, real copy from Hero.js)
     heroEyebrow: "Legal & Business Consulting",
+    heroSubtitle: "Legal Solutions & Strategic Consulting Tailored to Your Success",
+    heroDescription:
+      "Whether you're a corporation seeking regulatory guidance, an entrepreneur navigating business formation, or an individual in need of legal representation, our team is here to support you with clarity, precision, and results driven solutions.",
     heroCtaPrimary: "Contact us now",
     heroCtaSecondary: "Know us",
 
@@ -126,6 +129,10 @@ const translations = {
 
     // Hero
     heroEyebrow: "Consultoría Legal y de Negocios",
+    heroSubtitle:
+      "Soluciones Legales y Consultoría Estratégica a la Medida de tu Éxito",
+    heroDescription:
+      "Ya sea que tu empresa busque orientación regulatoria, seas un emprendedor en proceso de formalizar tu negocio, o necesites representación legal personal, nuestro equipo está aquí para apoyarte con claridad, precisión y soluciones orientadas a resultados.",
     heroCtaPrimary: "Contáctanos ahora",
     heroCtaSecondary: "Conócenos",
 

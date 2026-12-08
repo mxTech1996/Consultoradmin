@@ -87,7 +87,7 @@ const CartSectionComponent = () => {
         phone_number: "+52" + phone,
         services: services,
         order_number: idTransaction,
-        sender: "versalles",
+        sender: dataSite.email,
       },
       email_for_client_data: {
         email: email,
